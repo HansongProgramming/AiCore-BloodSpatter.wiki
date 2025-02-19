@@ -1,6 +1,4 @@
-# AiCore
-
-### Code Review:
+# AiCore - Code Review
 
 # AiCore.py :
 
