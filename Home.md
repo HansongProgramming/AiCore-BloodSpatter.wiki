@@ -29,3 +29,7 @@ class MainWindow(QMainWindow):
 ***
 
 # SegmentAndMap.py :
+```python
+class SegmentAndMap(QWidget):
+    dataUpdated = pyqtSignal(str)  
+```
